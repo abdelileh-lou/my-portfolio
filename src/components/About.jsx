@@ -1,14 +1,16 @@
 import React from "react";
 import abdelielhImg from "../assets/abdelileh.jpg";
 
-const skills = ["Machine Learning", "Deep Learning", "Python", "AWS", "NLP", "Data Science"];
+const skills = ["Machine Learning", "Deep Learning", "Python", "AWS", "NLP"];
 
 const About = () => (
   <section id="about" className="editorial-section">
     <div className="section-heading">
       <div>
         <div className="section-kicker">/02 About</div>
-        <h2>Some notes on <span className="accent italic-serif">who I am.</span></h2>
+        <h2>
+          Some notes on <span className="accent italic-serif">who I am.</span>
+        </h2>
       </div>
       <p>Data Science · Artificial Intelligence · Constantine, Algeria</p>
     </div>
@@ -27,7 +29,11 @@ const About = () => (
           I am also interested in Cloud Computing and AWS.
         </p>
         <div className="skills">
-          {skills.map((skill) => <span className="skill-pill" key={skill}>{skill}</span>)}
+          {skills.map((skill) => (
+            <span className="skill-pill" key={skill}>
+              {skill}
+            </span>
+          ))}
         </div>
       </div>
     </div>
