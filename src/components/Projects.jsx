@@ -2,6 +2,7 @@ import React from "react";
 import geneExpressionImage from "../assets/gene-expression.svg";
 import sarcasmDetectionImage from "../assets/sarcasm-detection.svg";
 import clusteringImage from "../assets/clustering.svg";
+import autonomousRescueImage from "../assets/autonomous-rescue.svg";
 
 const projects = [
   {
@@ -25,6 +26,13 @@ const projects = [
     link: "https://github.com/abdelileh-lou/balanced-kmeans-genetic-algorithm",
     image: clusteringImage,
   },
+  {
+    title: "Autonomous Rescue with Deep Reinforcement Learning",
+    description: "Training DQN and PPO agents to navigate dynamic rescue mazes, avoid hazards, and locate victims.",
+    tech: ["Python", "PyTorch", "DQN", "PPO"],
+    link: "https://github.com/abdelileh-lou/autonomous-rescue-deep-reinforcement-learning",
+    image: autonomousRescueImage,
+  },
 ];
 
 const Projects = () => (
@@ -41,7 +49,7 @@ const Projects = () => (
         <article className="project-card" key={project.title}>
           <img src={project.image} alt={`${project.title} illustration`} />
           <div className="project-content">
-            <div className="section-kicker">0{index + 1} / 03</div>
+            <div className="section-kicker">0{index + 1} / 0{projects.length}</div>
             <h3>{project.title}</h3>
             <p>{project.description}</p>
             <div className="project-tech">{project.tech.map((item) => <span key={item}>{item}</span>)}</div>

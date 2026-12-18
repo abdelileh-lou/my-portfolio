@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="title description">
+  <title id="title">Autonomous rescue maze</title>
+  <description id="description">A maze visualization with a rescue robot, victim, fire hazards, and exit.</description>
+  <rect width="800" height="420" fill="#e9e7e1"/>
+  <g fill="none" stroke="#0b0d12" stroke-width="10" stroke-linecap="square">
+    <path d="M70 70h660v280H70z"/>
+    <path d="M220 70v90H120v90h150v100"/>
+    <path d="M370 70v190h-100"/>
+    <path d="M370 260h150v90"/>
+    <path d="M520 70v110h210"/>
+    <path d="M520 180v70h90"/>
+  </g>
+  <g transform="translate(610 300)">
+    <circle r="23" fill="#2764c4"/>
+    <rect x="-10" y="-10" width="20" height="20" rx="4" fill="#e9e7e1"/>
+    <circle cx="-6" cy="-5" r="3" fill="#2764c4"/>
+    <circle cx="6" cy="-5" r="3" fill="#2764c4"/>
+  </g>
+  <g fill="#b95d45">
+    <circle cx="160" cy="300" r="18"/>
+    <circle cx="450" cy="120" r="18"/>
+  </g>
+  <g fill="#2764c4">
+    <circle cx="700" cy="300" r="14"/>
+  </g>
+  <g fill="#e9e7e1" stroke="#2764c4" stroke-width="6">
+    <rect x="677" y="277" width="46" height="46" rx="5"/>
+  </g>
+  <text x="66" y="395" fill="#777870" font-family="monospace" font-size="16" letter-spacing="3">DQN  /  PPO  /  RESCUE POLICY</text>
+</svg>
